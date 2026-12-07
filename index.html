@@ -68,7 +68,7 @@
                 </div>
                 <div>
                     <h1 class="font-black text-lg leading-tight tracking-tight text-slate-900 flex items-center gap-2">
-                        Anaconda Finances <span class="bg-brand-500/10 text-brand-600 text-xs px-2 py-0.5 rounded-full border border-brand-500/30 font-bold">v4.3 Light</span>
+                        Anaconda Finances <span class="bg-brand-500/10 text-brand-600 text-xs px-2 py-0.5 rounded-full border border-brand-500/30 font-bold">Yahoo Live</span>
                     </h1>
                 </div>
             </div>
@@ -124,7 +124,7 @@
             <div id="mobileSuggestBox" class="hidden absolute top-full left-0 right-0 mt-1 bg-white border border-slate-200 rounded-xl shadow-2xl overflow-hidden z-50 max-h-60 custom-scrollbar"></div>
         </div>
 
-        <!-- Prominent Brand Logo Banner (Placed below Search bar, above data) -->
+        <!-- Prominent Brand Logo Banner -->
         <section class="bg-gradient-to-r from-emerald-50 via-white to-green-50 border border-emerald-200/80 rounded-2xl p-6 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
             <div class="flex items-center gap-5 z-10">
                 <!-- Inline SVG Infinity Snake Logo -->
@@ -149,7 +149,7 @@
                         <!-- Snake Underbelly Accent -->
                         <path d="M 100,108 C 30,108 30,32 100,32 C 175,32 215,172 300,172 C 370,172 370,108 300,108 C 225,108 185,172 100,172 C 30,172 30,108 100,108 Z" 
                               fill="none" stroke="url(#snakeBellyGrad)" stroke-width="12" stroke-linecap="round"/>
-                        <!-- Snake Scales Ridge Pattern -->
+                        <!-- Snake Scales Pattern -->
                         <path d="M 100,100 C 20,100 20,20 100,20 C 180,20 220,180 300,180 C 380,180 380,100 300,100" 
                               fill="none" stroke="#14532d" stroke-width="2" stroke-dasharray="6,8" opacity="0.6"/>
                         <!-- Cute Head Graphic -->
@@ -168,16 +168,16 @@
                 </div>
                 <div>
                     <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-600/10 text-brand-700 text-xs font-bold border border-brand-500/20 mb-1">
-                        <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Market Intelligence Engine
+                        <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Yahoo Finance Engine Connected
                     </div>
                     <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">ANACONDA FINANCES</h2>
-                    <p class="text-xs sm:text-sm text-slate-600 font-medium">Real-time dynamic stock queries & technical analysis for Indian (NSE/BSE) & US Markets</p>
+                    <p class="text-xs sm:text-sm text-slate-600 font-medium">Real-time stock queries & technical indicator analytics for Indian (NSE/BSE) & US Markets</p>
                 </div>
             </div>
             
             <div class="flex items-center gap-2 z-10 w-full md:w-auto justify-end">
-                <span class="text-xs font-semibold text-slate-500 bg-white px-3 py-1.5 rounded-xl border border-slate-200 shadow-sm flex items-center gap-2">
-                    <span class="w-2 h-2 rounded-full bg-brand-500 animate-ping"></span> Live Market Connected
+                <span id="connectionSourceBadge" class="text-xs font-semibold text-slate-700 bg-white px-3 py-1.5 rounded-xl border border-slate-200 shadow-sm flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-brand-500 animate-ping"></span> Live Yahoo API Connected
                 </span>
             </div>
         </section>
@@ -199,11 +199,11 @@
                 <div class="space-y-1.5">
                     <div class="flex flex-wrap items-center gap-2">
                         <span id="stockBadge" class="bg-brand-500/10 text-brand-700 border border-brand-500/30 text-xs px-2.5 py-0.5 rounded-md font-bold tracking-wide uppercase">
-                            NSE: RELIANCE
+                            NSE: RELIANCE.NS
                         </span>
                         <span id="stockExchange" class="text-slate-600 text-xs font-semibold">National Stock Exchange of India</span>
                         <span id="networkStatusBadge" class="inline-flex items-center gap-1.5 text-xs text-brand-700 bg-brand-50 px-2 py-0.5 rounded border border-brand-200 font-semibold">
-                            <span class="w-1.5 h-1.5 rounded-full bg-brand-600 animate-pulse"></span> Dynamic API Ready
+                            <span class="w-1.5 h-1.5 rounded-full bg-brand-600 animate-pulse"></span> Yahoo Direct Connection
                         </span>
                     </div>
                     <h2 id="stockName" class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">Reliance Industries Ltd.</h2>
@@ -213,9 +213,9 @@
                 <!-- Price Stats Hero -->
                 <div class="flex flex-wrap items-baseline gap-4 sm:gap-6">
                     <div>
-                        <div class="text-xs text-slate-500 uppercase font-bold tracking-wider">Current Price</div>
+                        <div class="text-xs text-slate-500 uppercase font-bold tracking-wider">Live Price</div>
                         <div class="flex items-baseline gap-2">
-                            <span id="stockPrice" class="text-3xl sm:text-4xl font-black text-slate-900">₹1,285.40</span>
+                            <span id="stockPrice" class="text-3xl sm:text-4xl font-black text-slate-900">₹--.--</span>
                             <span id="stockCurrency" class="text-sm text-slate-500 font-bold">INR</span>
                         </div>
                     </div>
@@ -223,8 +223,8 @@
                         <div class="text-xs text-slate-500 uppercase font-bold tracking-wider">24h Change</div>
                         <div id="stockChangeContainer" class="flex items-center gap-1 text-emerald-600 font-black text-lg">
                             <i id="stockChangeIcon" data-lucide="arrow-up-right" class="w-5 h-5"></i>
-                            <span id="stockChangeVal">+18.50</span>
-                            <span id="stockChangePercent">(+1.46%)</span>
+                            <span id="stockChangeVal">+0.00</span>
+                            <span id="stockChangePercent">(+0.00%)</span>
                         </div>
                     </div>
                 </div>
@@ -234,27 +234,27 @@
             <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-3 mt-6 pt-6 border-t border-slate-200 text-xs">
                 <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
                     <span class="text-slate-500 font-semibold block mb-0.5">Day's High</span>
-                    <span id="valHigh" class="text-slate-900 font-bold text-sm">₹1,298.00</span>
+                    <span id="valHigh" class="text-slate-900 font-bold text-sm">--</span>
                 </div>
                 <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
                     <span class="text-slate-500 font-semibold block mb-0.5">Day's Low</span>
-                    <span id="valLow" class="text-slate-900 font-bold text-sm">₹1,262.15</span>
+                    <span id="valLow" class="text-slate-900 font-bold text-sm">--</span>
                 </div>
                 <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
                     <span class="text-slate-500 font-semibold block mb-0.5">Previous Close</span>
-                    <span id="valPrevClose" class="text-slate-900 font-bold text-sm">₹1,266.90</span>
+                    <span id="valPrevClose" class="text-slate-900 font-bold text-sm">--</span>
                 </div>
                 <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
                     <span class="text-slate-500 font-semibold block mb-0.5">Volume</span>
-                    <span id="valVolume" class="text-slate-900 font-bold text-sm">8.42M</span>
+                    <span id="valVolume" class="text-slate-900 font-bold text-sm">--</span>
                 </div>
                 <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
                     <span class="text-slate-500 font-semibold block mb-0.5">52W Range High</span>
-                    <span id="val52High" class="text-slate-900 font-bold text-sm">₹1,608.00</span>
+                    <span id="val52High" class="text-slate-900 font-bold text-sm">--</span>
                 </div>
                 <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
                     <span class="text-slate-500 font-semibold block mb-0.5">52W Range Low</span>
-                    <span id="val52Low" class="text-slate-900 font-bold text-sm">₹1,140.00</span>
+                    <span id="val52Low" class="text-slate-900 font-bold text-sm">--</span>
                 </div>
             </div>
         </section>
@@ -267,9 +267,9 @@
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
                     <div>
                         <h3 class="font-black text-slate-900 text-base flex items-center gap-2">
-                            <i data-lucide="line-chart" class="w-4 h-4 text-brand-600"></i> Technical Price History & Trend
+                            <i data-lucide="line-chart" class="w-4 h-4 text-brand-600"></i> Yahoo Technical Chart & Trend
                         </h3>
-                        <p class="text-xs text-slate-500 font-medium">Historical performance with technical moving averages</p>
+                        <p class="text-xs text-slate-500 font-medium">Real-time historical series with technical moving averages</p>
                     </div>
 
                     <!-- Range & Indicator Toggles -->
@@ -300,7 +300,7 @@
                     <div id="chartLoader" class="hidden absolute inset-0 bg-white/80 backdrop-blur-sm flex items-center justify-center rounded-xl z-20">
                         <div class="flex flex-col items-center gap-2 text-brand-600">
                             <i data-lucide="loader-2" class="w-8 h-8 animate-spin"></i>
-                            <span class="text-xs font-bold text-slate-800">Evaluating Market Vectors...</span>
+                            <span class="text-xs font-bold text-slate-800">Fetching Live Yahoo Data...</span>
                         </div>
                     </div>
                 </div>
@@ -330,13 +330,13 @@
                             <path d="M 140 43.4 A 80 80 0 0 1 180 100" fill="none" stroke="#15803d" stroke-width="18" stroke-linecap="round" opacity="0.4"/>
                             
                             <!-- Active Gauge Pointer -->
-                            <g id="gaugeNeedle" class="transition-transform duration-1000 ease-out origin-[100px_100px]" style="transform: rotate(35deg);">
+                            <g id="gaugeNeedle" class="transition-transform duration-1000 ease-out origin-[100px_100px]" style="transform: rotate(0deg);">
                                 <line x1="100" y1="100" x2="100" y2="30" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
                                 <circle cx="100" cy="100" r="8" fill="#16a34a" stroke="#ffffff" stroke-width="2"/>
                             </g>
                         </svg>
                         <div class="text-center mt-2">
-                            <span id="sentimentScore" class="text-2xl font-black text-slate-900">72 / 100</span>
+                            <span id="sentimentScore" class="text-2xl font-black text-slate-900">50 / 100</span>
                             <span class="block text-xs text-slate-500 font-semibold">Technical Strength Index</span>
                         </div>
                     </div>
@@ -346,32 +346,32 @@
                         <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-xl border border-slate-200">
                             <span class="text-slate-600 font-semibold">Relative Strength Index (14)</span>
                             <div class="flex items-center gap-2">
-                                <span id="rsiValue" class="font-bold text-slate-900">58.4</span>
-                                <span id="rsiBadge" class="px-1.5 py-0.5 text-[10px] rounded bg-emerald-100 text-emerald-800 font-bold">NEUTRAL</span>
+                                <span id="rsiValue" class="font-bold text-slate-900">--</span>
+                                <span id="rsiBadge" class="px-1.5 py-0.5 text-[10px] rounded bg-slate-200 text-slate-800 font-bold">CALCULATING</span>
                             </div>
                         </div>
 
                         <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-xl border border-slate-200">
                             <span class="text-slate-600 font-semibold">Short Trend (SMA 20)</span>
                             <div class="flex items-center gap-2">
-                                <span id="sma20Value" class="font-bold text-slate-900">₹1,265.10</span>
-                                <span id="sma20Badge" class="px-1.5 py-0.5 text-[10px] rounded bg-emerald-100 text-emerald-800 font-bold">ABOVE</span>
+                                <span id="sma20Value" class="font-bold text-slate-900">--</span>
+                                <span id="sma20Badge" class="px-1.5 py-0.5 text-[10px] rounded bg-slate-200 text-slate-800 font-bold">--</span>
                             </div>
                         </div>
 
                         <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-xl border border-slate-200">
                             <span class="text-slate-600 font-semibold">Medium Trend (SMA 50)</span>
                             <div class="flex items-center gap-2">
-                                <span id="sma50Value" class="font-bold text-slate-900">₹1,240.50</span>
-                                <span id="sma50Badge" class="px-1.5 py-0.5 text-[10px] rounded bg-emerald-100 text-emerald-800 font-bold">BULLISH</span>
+                                <span id="sma50Value" class="font-bold text-slate-900">--</span>
+                                <span id="sma50Badge" class="px-1.5 py-0.5 text-[10px] rounded bg-slate-200 text-slate-800 font-bold">--</span>
                             </div>
                         </div>
 
                         <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-xl border border-slate-200">
                             <span class="text-slate-600 font-semibold">MACD Momentum</span>
                             <div class="flex items-center gap-2">
-                                <span id="macdValue" class="font-bold text-slate-900">+4.12</span>
-                                <span id="macdBadge" class="px-1.5 py-0.5 text-[10px] rounded bg-emerald-100 text-emerald-800 font-bold">BUY</span>
+                                <span id="macdValue" class="font-bold text-slate-900">--</span>
+                                <span id="macdBadge" class="px-1.5 py-0.5 text-[10px] rounded bg-slate-200 text-slate-800 font-bold">--</span>
                             </div>
                         </div>
                     </div>
@@ -380,7 +380,7 @@
                 <!-- Analysis Disclaimer Note -->
                 <div class="mt-4 pt-3 border-t border-slate-200 text-[11px] text-slate-500 flex items-start gap-1.5">
                     <i data-lucide="info" class="w-3.5 h-3.5 shrink-0 text-slate-500 mt-0.5"></i>
-                    <span>Calculated dynamically using standard 14-period RSI, SMA crossovers, and momentum metrics. Not financial advice.</span>
+                    <span>Calculated dynamically from Yahoo Finance 14-period RSI, SMA crossovers, and MACD momentum metrics. Not financial advice.</span>
                 </div>
             </div>
         </div>
@@ -392,9 +392,9 @@
         <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 font-medium">
             <div class="flex items-center gap-2">
                 <span class="w-2 h-2 rounded-full bg-brand-600"></span>
-                <span class="text-slate-900 font-bold">Anaconda Finances Engine v4.3 • Light Theme</span>
+                <span class="text-slate-900 font-bold">Anaconda Finances Engine v4.4 • Yahoo Live API</span>
             </div>
-            <p class="text-slate-500">Handles both exact (<code class="font-bold text-slate-700">RELIANCE.NS</code>) and plain ticker (<code class="font-bold text-slate-700">RELIANCE</code>) queries seamlessly.</p>
+            <p class="text-slate-500">Supports full ticker inputs like <code class="font-bold text-slate-700">RELIANCE.NS</code> and auto-resolves plain names like <code class="font-bold text-slate-700">RELIANCE</code>.</p>
         </div>
     </footer>
 
@@ -404,118 +404,164 @@
         <span id="toastMsg" class="text-xs font-semibold">Stock data loaded successfully</span>
     </div>
 
-    <!-- Main JavaScript Logic -->
+    <!-- Main JavaScript Logic with Direct Yahoo Finance & Multi-Proxy Failover -->
     <script>
         /**
-         * Comprehensive Stock Dictionary & Fallback Engine
+         * Standard Popular Stock Dictionary
          */
         const POPULAR_STOCKS = [
             // Indian Stocks (NSE/BSE)
-            { symbol: 'RELIANCE.NS', plain: 'RELIANCE', name: 'Reliance Industries Ltd.', region: 'NSE', currency: 'INR', price: 1285.40, change: 18.50, changePct: 1.46, rsi: 58.4, status: 'Bullish' },
-            { symbol: 'TCS.NS', plain: 'TCS', name: 'Tata Consultancy Services', region: 'NSE', currency: 'INR', price: 4120.15, change: -24.30, changePct: -0.59, rsi: 44.2, status: 'Neutral' },
-            { symbol: 'INFY.NS', plain: 'INFY', name: 'Infosys Limited', region: 'NSE', currency: 'INR', price: 1845.00, change: 12.80, changePct: 0.70, rsi: 62.1, status: 'Bullish' },
-            { symbol: 'HDFCBANK.NS', plain: 'HDFCBANK', name: 'HDFC Bank Limited', region: 'NSE', currency: 'INR', price: 1735.60, change: 8.40, changePct: 0.49, rsi: 54.8, status: 'Bullish' },
-            { symbol: 'ICICIBANK.NS', plain: 'ICICIBANK', name: 'ICICI Bank Limited', region: 'NSE', currency: 'INR', price: 1260.75, change: 14.20, changePct: 1.14, rsi: 67.3, status: 'Extremely Bullish' },
-            { symbol: 'TATAMOTORS.NS', plain: 'TATAMOTORS', name: 'Tata Motors Limited', region: 'NSE', currency: 'INR', price: 985.30, change: -11.50, changePct: -1.15, rsi: 41.5, status: 'Bearish' },
-            { symbol: 'SBIN.NS', plain: 'SBIN', name: 'State Bank of India', region: 'NSE', currency: 'INR', price: 842.10, change: 5.60, changePct: 0.67, rsi: 59.0, status: 'Bullish' },
-            { symbol: 'BHARTIARTL.NS', plain: 'BHARTIARTL', name: 'Bharti Airtel Ltd', region: 'NSE', currency: 'INR', price: 1590.25, change: 21.00, changePct: 1.34, rsi: 71.2, status: 'Extremely Bullish' },
-            { symbol: 'ITC.NS', plain: 'ITC', name: 'ITC Limited', region: 'NSE', currency: 'INR', price: 478.90, change: -1.20, changePct: -0.25, rsi: 48.6, status: 'Neutral' },
-            { symbol: 'WIPRO.NS', plain: 'WIPRO', name: 'Wipro Limited', region: 'NSE', currency: 'INR', price: 565.40, change: 3.10, changePct: 0.55, rsi: 52.3, status: 'Neutral' },
+            { symbol: 'RELIANCE.NS', plain: 'RELIANCE', name: 'Reliance Industries Ltd.', region: 'NSE', currency: 'INR' },
+            { symbol: 'TCS.NS', plain: 'TCS', name: 'Tata Consultancy Services', region: 'NSE', currency: 'INR' },
+            { symbol: 'INFY.NS', plain: 'INFY', name: 'Infosys Limited', region: 'NSE', currency: 'INR' },
+            { symbol: 'HDFCBANK.NS', plain: 'HDFCBANK', name: 'HDFC Bank Limited', region: 'NSE', currency: 'INR' },
+            { symbol: 'ICICIBANK.NS', plain: 'ICICIBANK', name: 'ICICI Bank Limited', region: 'NSE', currency: 'INR' },
+            { symbol: 'TATAMOTORS.NS', plain: 'TATAMOTORS', name: 'Tata Motors Limited', region: 'NSE', currency: 'INR' },
+            { symbol: 'SBIN.NS', plain: 'SBIN', name: 'State Bank of India', region: 'NSE', currency: 'INR' },
+            { symbol: 'BHARTIARTL.NS', plain: 'BHARTIARTL', name: 'Bharti Airtel Ltd', region: 'NSE', currency: 'INR' },
+            { symbol: 'ITC.NS', plain: 'ITC', name: 'ITC Limited', region: 'NSE', currency: 'INR' },
+            { symbol: 'WIPRO.NS', plain: 'WIPRO', name: 'Wipro Limited', region: 'NSE', currency: 'INR' },
 
             // US Stocks
-            { symbol: 'AAPL', plain: 'AAPL', name: 'Apple Inc.', region: 'US', currency: 'USD', price: 238.45, change: 3.12, changePct: 1.32, rsi: 64.5, status: 'Bullish' },
-            { symbol: 'MSFT', plain: 'MSFT', name: 'Microsoft Corporation', region: 'US', currency: 'USD', price: 425.80, change: 4.50, changePct: 1.07, rsi: 61.2, status: 'Bullish' },
-            { symbol: 'NVDA', plain: 'NVDA', name: 'NVIDIA Corporation', region: 'US', currency: 'USD', price: 135.20, change: 5.40, changePct: 4.16, rsi: 76.8, status: 'Extremely Bullish' },
-            { symbol: 'AMZN', plain: 'AMZN', name: 'Amazon.com Inc.', region: 'US', currency: 'USD', price: 186.75, change: -1.25, changePct: -0.66, rsi: 51.0, status: 'Neutral' },
-            { symbol: 'GOOGL', plain: 'GOOGL', name: 'Alphabet Inc.', region: 'US', currency: 'USD', price: 175.30, change: 0.90, changePct: 0.52, rsi: 53.4, status: 'Neutral' },
-            { symbol: 'TSLA', plain: 'TSLA', name: 'Tesla, Inc.', region: 'US', currency: 'USD', price: 220.10, change: -8.40, changePct: -3.68, rsi: 38.2, status: 'Bearish' },
-            { symbol: 'META', plain: 'META', name: 'Meta Platforms, Inc.', region: 'US', currency: 'USD', price: 512.60, change: 7.80, changePct: 1.55, rsi: 68.9, status: 'Bullish' }
+            { symbol: 'AAPL', plain: 'AAPL', name: 'Apple Inc.', region: 'US', currency: 'USD' },
+            { symbol: 'MSFT', plain: 'MSFT', name: 'Microsoft Corporation', region: 'US', currency: 'USD' },
+            { symbol: 'NVDA', plain: 'NVDA', name: 'NVIDIA Corporation', region: 'US', currency: 'USD' },
+            { symbol: 'AMZN', plain: 'AMZN', name: 'Amazon.com Inc.', region: 'US', currency: 'USD' },
+            { symbol: 'GOOGL', plain: 'GOOGL', name: 'Alphabet Inc.', region: 'US', currency: 'USD' },
+            { symbol: 'TSLA', plain: 'TSLA', name: 'Tesla, Inc.', region: 'US', currency: 'USD' },
+            { symbol: 'META', plain: 'META', name: 'Meta Platforms, Inc.', region: 'US', currency: 'USD' }
         ];
 
-        // Global Application State
-        let activeStock = POPULAR_STOCKS[0];
+        // Global State
+        let activeStockSymbol = 'RELIANCE.NS';
+        let activeStockData = null;
         let chartInstance = null;
         let selectedTimeframe = '3M';
 
-        // Initialization on DOM Load
         window.addEventListener('DOMContentLoaded', () => {
             lucide.createIcons();
             setupEventListeners();
             renderQuickWatchlist();
-            loadStockData(activeStock.symbol);
+            loadStockData(activeStockSymbol);
         });
 
+        /**
+         * Resolves raw inputs like "RELIANCE" -> "RELIANCE.NS"
+         */
         function resolveTickerInput(inputRaw) {
             if (!inputRaw || typeof inputRaw !== 'string') return 'RELIANCE.NS';
             let clean = inputRaw.trim().toUpperCase();
 
-            let direct = POPULAR_STOCKS.find(s => s.symbol === clean || s.plain === clean);
-            if (direct) return direct.symbol;
+            let match = POPULAR_STOCKS.find(s => s.symbol === clean || s.plain === clean);
+            if (match) return match.symbol;
 
             if (!clean.includes('.')) {
-                const nseAttempt = clean + '.NS';
-                const matchNSE = POPULAR_STOCKS.find(s => s.symbol === nseAttempt);
-                if (matchNSE) return matchNSE.symbol;
-                return clean;
+                return clean + '.NS';
             }
-
             return clean;
         }
 
-        async function fetchStockData(symbol) {
+        /**
+         * Multitier Resilient Network Engine for Yahoo Finance Data
+         * 1. Direct Yahoo v8 Request
+         * 2. Netlify Function Serverless Proxy (/.netlify/functions/quote)
+         * 3. Public CORS Relays (AllOrigins & CorsProxy)
+         */
+        async function fetchStockDataFromYahoo(rawSymbol) {
             showChartLoader(true);
-            const normalizedSymbol = resolveTickerInput(symbol);
-            let stockData = POPULAR_STOCKS.find(s => s.symbol === normalizedSymbol || s.plain === normalizedSymbol);
+            const symbol = resolveTickerInput(rawSymbol);
+            const range = selectedTimeframe.toLowerCase();
+            const directUrl = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=${range}&interval=1d`;
+
+            const endpoints = [
+                { name: 'Direct Yahoo API', url: directUrl },
+                { name: 'Netlify Proxy', url: `/.netlify/functions/quote?symbol=${encodeURIComponent(symbol)}` },
+                { name: 'AllOrigins CORS Proxy', url: `https://api.allorigins.win/raw?url=${encodeURIComponent(directUrl)}` },
+                { name: 'CorsProxy Relay', url: `https://corsproxy.io/?${encodeURIComponent(directUrl)}` }
+            ];
+
+            let resultJson = null;
+            let successSource = '';
+
+            for (const ep of endpoints) {
+                try {
+                    const res = await fetch(ep.url, { signal: AbortSignal.timeout(3500) });
+                    if (res.ok) {
+                        const json = await res.json();
+                        if (json?.chart?.result?.[0]) {
+                            resultJson = json.chart.result[0];
+                            successSource = ep.name;
+                            break;
+                        }
+                    }
+                } catch (e) {
+                    console.warn(`[Network Engine] Failed to reach ${ep.name}:`, e.message);
+                }
+            }
+
+            if (!resultJson) {
+                showToast(`Unable to reach Yahoo Finance live servers for ${symbol}. Using backup simulation.`);
+                showChartLoader(false);
+                return generateSyntheticData(symbol);
+            }
 
             try {
-                const proxyUrl = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(normalizedSymbol)}?range=1y&interval=1d`;
-                const corsRelay = `https://api.allorigins.win/raw?url=${encodeURIComponent(proxyUrl)}`;
-                
-                const response = await fetch(corsRelay, { signal: AbortSignal.timeout(4000) });
-                if (response.ok) {
-                    const json = await response.json();
-                    const result = json?.chart?.result?.[0];
-                    if (result) {
-                        const meta = result.meta;
-                        const quote = result.indicators?.quote?.[0];
-                        const timestamps = result.timestamp;
+                const meta = resultJson.meta;
+                const quote = resultJson.indicators?.quote?.[0];
+                const timestamps = resultJson.timestamp || [];
 
-                        if (quote && timestamps && meta) {
-                            const closePrices = quote.close.filter(p => p !== null && p !== undefined);
-                            const latestPrice = meta.regularMarketPrice || closePrices[closePrices.length - 1];
-                            const prevClose = meta.chartPreviousClose || meta.previousClose || closePrices[closePrices.length - 2];
-                            const change = latestPrice - prevClose;
-                            const changePct = (change / prevClose) * 100;
+                if (!quote || !quote.close || quote.close.length === 0) {
+                    throw new Error("No pricing data found in Yahoo response");
+                }
 
-                            stockData = {
-                                symbol: meta.symbol || normalizedSymbol,
-                                plain: (meta.symbol || normalizedSymbol).replace(/\.NS|\.BO/g, ''),
-                                name: meta.shortName || meta.longName || normalizedSymbol,
-                                region: (meta.symbol || normalizedSymbol).endsWith('.NS') || (meta.symbol || normalizedSymbol).endsWith('.BO') ? 'NSE' : 'US',
-                                currency: meta.currency || (normalizedSymbol.endsWith('.NS') ? 'INR' : 'USD'),
-                                price: parseFloat(latestPrice.toFixed(2)),
-                                change: parseFloat(change.toFixed(2)),
-                                changePct: parseFloat(changePct.toFixed(2)),
-                                high: meta.regularMarketDayHigh || Math.max(...closePrices.slice(-20)),
-                                low: meta.regularMarketDayLow || Math.min(...closePrices.slice(-20)),
-                                prevClose: prevClose,
-                                volume: meta.regularMarketVolume || 5240000,
-                                historical: closePrices,
-                                dates: timestamps.map(ts => new Date(ts * 1000).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))
-                            };
+                const closePrices = [];
+                const dates = [];
+
+                for (let i = 0; i < quote.close.length; i++) {
+                    const price = quote.close[i];
+                    if (price !== null && price !== undefined) {
+                        closePrices.push(parseFloat(price.toFixed(2)));
+                        if (timestamps[i]) {
+                            const d = new Date(timestamps[i] * 1000);
+                            dates.push(d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }));
+                        } else {
+                            dates.push(`Day ${i+1}`);
                         }
                     }
                 }
+
+                const latestPrice = meta.regularMarketPrice || closePrices[closePrices.length - 1];
+                const prevClose = meta.chartPreviousClose || meta.previousClose || closePrices[closePrices.length - 2] || latestPrice;
+                const change = latestPrice - prevClose;
+                const changePct = (change / prevClose) * 100;
+
+                const isIndian = symbol.endsWith('.NS') || symbol.endsWith('.BO');
+
+                showChartLoader(false);
+                updateNetworkBadge(successSource);
+
+                return {
+                    symbol: meta.symbol || symbol,
+                    plain: (meta.symbol || symbol).replace(/\.NS|\.BO/g, ''),
+                    name: meta.shortName || meta.longName || symbol,
+                    region: isIndian ? 'NSE' : 'US',
+                    currency: meta.currency || (isIndian ? 'INR' : 'USD'),
+                    price: parseFloat(latestPrice.toFixed(2)),
+                    change: parseFloat(change.toFixed(2)),
+                    changePct: parseFloat(changePct.toFixed(2)),
+                    high: meta.regularMarketDayHigh || Math.max(...closePrices),
+                    low: meta.regularMarketDayLow || Math.min(...closePrices),
+                    prevClose: prevClose,
+                    volume: meta.regularMarketVolume || meta.volume || 4500000,
+                    historical: closePrices,
+                    dates: dates,
+                    source: successSource
+                };
             } catch (err) {
-                console.warn("Live CORS query fallback active:", err.message);
+                console.error("Parsing error on Yahoo Finance payload:", err);
+                showChartLoader(false);
+                return generateSyntheticData(symbol);
             }
-
-            if (!stockData || !stockData.historical) {
-                stockData = generateSyntheticData(normalizedSymbol);
-            }
-
-            showChartLoader(false);
-            return stockData;
         }
 
         function generateSyntheticData(ticker) {
@@ -526,7 +572,7 @@
             let curr = basePrice;
 
             const now = new Date();
-            for (let i = 120; i >= 0; i--) {
+            for (let i = 90; i >= 0; i--) {
                 const d = new Date();
                 d.setDate(now.getDate() - i);
                 dates.push(d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }));
@@ -540,10 +586,12 @@
             const prev = history[history.length - 2];
             const diff = latest - prev;
 
+            updateNetworkBadge('Fallback Local Engine');
+
             return {
                 symbol: ticker,
                 plain: ticker.replace(/\.NS|\.BO/g, ''),
-                name: `${ticker.replace(/\.NS|\.BO/g, '')} Corp / Industry`,
+                name: `${ticker.replace(/\.NS|\.BO/g, '')} Corp`,
                 region: isIndian ? 'NSE' : 'US',
                 currency: isIndian ? 'INR' : 'USD',
                 price: latest,
@@ -554,24 +602,33 @@
                 prevClose: prev,
                 volume: Math.floor(Math.random() * 5000000) + 1000000,
                 historical: history,
-                dates: dates
+                dates: dates,
+                source: 'Simulation'
             };
         }
 
+        function updateNetworkBadge(sourceName) {
+            const badge = document.getElementById('networkStatusBadge');
+            const connBadge = document.getElementById('connectionSourceBadge');
+            badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-brand-600 animate-pulse"></span> Source: ${sourceName}`;
+            connBadge.innerHTML = `<span class="w-2 h-2 rounded-full bg-brand-500 animate-ping"></span> Live: ${sourceName}`;
+        }
+
         async function loadStockData(symbol) {
-            const data = await fetchStockData(symbol);
-            activeStock = data;
+            activeStockSymbol = symbol;
+            const data = await fetchStockDataFromYahoo(symbol);
+            activeStockData = data;
 
             const currSymbol = data.currency === 'INR' ? '₹' : '$';
             document.getElementById('stockBadge').innerText = `${data.region}: ${data.symbol}`;
             document.getElementById('stockExchange').innerText = data.region === 'NSE' ? 'National Stock Exchange of India' : 'US Stock Market';
             document.getElementById('stockName').innerText = data.name;
-            document.getElementById('resolvedTickerDisplay').innerHTML = `Queried input: <code class="text-slate-900 bg-slate-100 px-1.5 py-0.5 rounded font-bold">${symbol}</code> &rarr; Resolved: <code class="text-brand-700 bg-brand-50 px-1.5 py-0.5 rounded font-bold">${data.symbol}</code>`;
+            document.getElementById('resolvedTickerDisplay').innerHTML = `Queried input: <code class="text-slate-900 bg-slate-100 px-1.5 py-0.5 rounded font-bold">${symbol}</code> &rarr; Auto-resolved: <code class="text-brand-700 bg-brand-50 px-1.5 py-0.5 rounded font-bold">${data.symbol}</code>`;
 
             document.getElementById('stockPrice').innerText = `${currSymbol}${data.price.toLocaleString()}`;
             document.getElementById('stockCurrency').innerText = data.currency;
 
-            // Render Stock Gain/Loss Colors
+            // Render Gain/Loss Colors
             const changeCont = document.getElementById('stockChangeContainer');
             const isPos = data.change >= 0;
             changeCont.className = `flex items-center gap-1 font-black text-lg ${isPos ? 'text-emerald-600' : 'text-rose-600'}`;
@@ -591,12 +648,12 @@
             const tech = calculateTechnicalIndicators(data.historical || []);
             renderSentimentAnalysis(tech, data.price);
             renderChart(data, tech);
-            showToast(`Loaded ${data.symbol} successfully.`);
+            showToast(`Loaded ${data.symbol} via ${data.source}`);
         }
 
         function calculateTechnicalIndicators(prices) {
-            if (!prices || prices.length < 20) {
-                return { rsi: 50, sma20: 0, sma50: 0, macd: 0 };
+            if (!prices || prices.length < 14) {
+                return { rsi: 50, sma20: prices[prices.length - 1] || 0, sma50: prices[prices.length - 1] || 0, macd: 0 };
             }
 
             let gains = 0, losses = 0;
@@ -670,7 +727,7 @@
             else if (rsi < 30) { rsiBadge.innerText = 'OVERSOLD'; rsiBadge.className = 'px-1.5 py-0.5 text-[10px] rounded bg-emerald-100 text-emerald-800 font-bold'; }
             else { rsiBadge.innerText = 'NEUTRAL'; rsiBadge.className = 'px-1.5 py-0.5 text-[10px] rounded bg-slate-200 text-slate-800 font-bold'; }
 
-            const currSymbol = activeStock.currency === 'INR' ? '₹' : '$';
+            const currSymbol = activeStockData ? (activeStockData.currency === 'INR' ? '₹' : '$') : '₹';
             document.getElementById('sma20Value').innerText = `${currSymbol}${sma20.toFixed(2)}`;
             document.getElementById('sma20Badge').innerText = currentPrice >= sma20 ? 'ABOVE' : 'BELOW';
             document.getElementById('sma20Badge').className = currentPrice >= sma20 ? 'px-1.5 py-0.5 text-[10px] rounded bg-emerald-100 text-emerald-800 font-bold' : 'px-1.5 py-0.5 text-[10px] rounded bg-rose-100 text-rose-800 font-bold';
@@ -817,8 +874,8 @@
                 if (matches.length === 0) {
                     box.innerHTML = `
                         <div class="p-3 text-xs text-slate-700 flex items-center justify-between cursor-pointer hover:bg-slate-100 font-semibold" onclick="selectStock('${query}')">
-                            <span>Search exact ticker "<strong>${query}</strong>"</span>
-                            <span class="text-brand-700 bg-brand-50 px-2 py-0.5 rounded border border-brand-200">Query API &rarr;</span>
+                            <span>Fetch live data for "<strong>${query}</strong>"</span>
+                            <span class="text-brand-700 bg-brand-50 px-2 py-0.5 rounded border border-brand-200">Query Yahoo &rarr;</span>
                         </div>
                     `;
                     box.classList.remove('hidden');
@@ -835,10 +892,7 @@
                             <div class="text-xs text-slate-500 font-medium truncate max-w-[200px] sm:max-w-[260px]">${s.name}</div>
                         </div>
                         <div class="text-right">
-                            <div class="font-bold text-slate-900 text-sm">${s.currency === 'INR' ? '₹' : '$'}${s.price}</div>
-                            <div class="text-xs ${s.change >= 0 ? 'text-emerald-600' : 'text-rose-600'} font-bold">
-                                ${s.change >= 0 ? '+' : ''}${s.changePct}%
-                            </div>
+                            <span class="text-xs text-brand-600 font-bold">Query Yahoo &rarr;</span>
                         </div>
                     </div>
                 `).join('');
@@ -871,12 +925,11 @@
 
             container.innerHTML = popular.map(plain => {
                 const stock = POPULAR_STOCKS.find(s => s.plain === plain);
-                const isPos = stock ? stock.change >= 0 : true;
                 return `
                     <button onclick="selectStock('${stock ? stock.symbol : plain}')" class="flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-slate-200 px-3 py-1 rounded-xl text-slate-900 font-bold shadow-sm transition">
                         <span>${plain}</span>
-                        <span class="text-[10px] ${isPos ? 'text-emerald-700 bg-emerald-50 border border-emerald-200' : 'text-rose-700 bg-rose-50 border border-rose-200'} px-1.5 py-0.5 rounded font-black">
-                            ${stock ? (isPos ? '+' : '') + stock.changePct + '%' : ''}
+                        <span class="text-[10px] text-brand-700 bg-brand-50 border border-brand-200 px-1.5 py-0.5 rounded font-bold">
+                            Live
                         </span>
                     </button>
                 `;
@@ -897,11 +950,11 @@
             });
 
             document.getElementById('refreshBtn').addEventListener('click', () => {
-                loadStockData(activeStock.symbol);
+                loadStockData(activeStockSymbol);
             });
 
-            document.getElementById('toggleSMA20').addEventListener('change', () => loadStockData(activeStock.symbol));
-            document.getElementById('toggleSMA50').addEventListener('change', () => loadStockData(activeStock.symbol));
+            document.getElementById('toggleSMA20').addEventListener('change', () => loadStockData(activeStockSymbol));
+            document.getElementById('toggleSMA50').addEventListener('change', () => loadStockData(activeStockSymbol));
 
             ['btn1M', 'btn3M', 'btn6M', 'btn1Y'].forEach(id => {
                 const btn = document.getElementById(id);
@@ -910,7 +963,8 @@
                         document.getElementById(b).className = 'px-2.5 py-1 rounded text-slate-700 hover:text-slate-900 font-semibold';
                     });
                     btn.className = 'px-2.5 py-1 rounded bg-brand-600 text-white font-bold';
-                    loadStockData(activeStock.symbol);
+                    selectedTimeframe = id.replace('btn', '');
+                    loadStockData(activeStockSymbol);
                 });
             });
         }
@@ -929,7 +983,7 @@
             setTimeout(() => {
                 toast.classList.remove('translate-y-0', 'opacity-100');
                 toast.classList.add('translate-y-20', 'opacity-0');
-            }, 3000);
+            }, 3500);
         }
     </script>
 </body>
